@@ -1,0 +1,1 @@
+# AI-Based-COVID-Alert-System-on-Embedded-Platform
